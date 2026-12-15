@@ -443,24 +443,25 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
         <div class="planet p-tijera"><div class="surface"></div></div>
       </div>
       <div class="card">
-        <p class="mono"><span class="num" data-i18n="p3.num">Planeta 03</span><span class="tag" data-i18n="p3.class">Clase: sistema de reservas</span></p>
+        <p class="mono"><span class="num" data-i18n="p3.num">Planeta 03</span><span class="tag" data-i18n="p3.class">Clase: plataforma SaaS de reservas</span></p>
         <h3>Tijerapp</h3>
-        <p class="desc" data-i18n="p3.desc">Sistema de reservas para peluquerías y barberías, con tres roles: clientes, personal y administración.</p>
+        <p class="desc" data-i18n="p3.desc">Plataforma de reservas para peluquerías, barberías y otros negocios con cita previa. Cada negocio tiene su subdominio, su marca y tres roles: clientes, personal y administración.</p>
+        <span class="status" data-i18n="p3.status">En desarrollo · código privado</span>
         <div class="mission">
           <h4 data-i18n="m.did">Lo que construí</h4>
           <ul>
             <li data-i18n="p3.l1">Evité las reservas duplicadas con bloqueo pesimista en la base de datos (SELECT … FOR UPDATE).</li>
-            <li data-i18n="p3.l2">Revocación inmediata de sesiones: el estado del usuario se comprueba en cada petición, sin esperar a que caduque el JWT.</li>
-            <li data-i18n="p3.l3">Migraciones de base de datos versionadas.</li>
-            <li data-i18n="p3.l4">Pruebas de extremo a extremo con Playwright.</li>
-            <li data-i18n="p3.l5">Despliegue con Docker y nginx.</li>
+            <li data-i18n="p3.l2">Multi-negocio: una sola instalación atiende a muchos negocios, con los datos de cada uno aislados y su propia zona horaria.</li>
+            <li data-i18n="p3.l3">Suscripciones con Stripe: prueba gratis, pago mensual y modo de solo lectura si el negocio deja de pagar.</li>
+            <li data-i18n="p3.l4">Chat en tiempo real, avisos de citas por email con la marca de cada negocio e integración con la API de WhatsApp.</li>
+            <li data-i18n="p3.l5">Revocación inmediata de sesiones: el estado del usuario se comprueba en cada petición, sin esperar a que caduque el JWT.</li>
+            <li data-i18n="p3.l6">Migraciones versionadas, pruebas de extremo a extremo con Playwright y despliegue con Docker y nginx.</li>
           </ul>
         </div>
         <div class="atmo">
           <h4 data-i18n="m.atmo">Atmósfera</h4>
-          <ul class="chips"><li>Angular</li><li>NestJS</li><li>TypeORM</li><li>MySQL</li><li>Playwright</li><li>Docker</li><li>nginx</li></ul>
+          <ul class="chips"><li>Angular</li><li>NestJS</li><li>TypeORM</li><li>MySQL</li><li>Stripe</li><li>Socket.IO</li><li>Playwright</li><li>Docker</li><li>nginx</li></ul>
         </div>
-        <a class="btn" data-repo="tijera" href="#" target="_blank" rel="noopener"><span data-i18n="m.code">Ver código en GitHub</span> <span aria-hidden="true">↗</span></a>
       </div>
     </article>
 
@@ -475,20 +476,22 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="card">
         <p class="mono"><span class="num" data-i18n="p4.num">Señal detectada</span><span class="tag" data-i18n="p4.class">Clase: videojuego · sin cartografiar</span></p>
         <h3>Little Wild</h3>
-        <p class="desc" data-i18n="p4.desc">Mi proyecto personal de videojuego: supervivencia en tercera persona donde controlas a un pequeño anolis en una selva inspirada en Madagascar. La escala es la mecánica central: todo es enorme y casi todo te puede comer.</p>
-        <span class="status" data-i18n="p4.status">En desarrollo</span>
+        <p class="desc" data-i18n="p4.desc">Mi proyecto personal de videojuego: supervivencia en tercera persona donde controlas a un pequeño anolis que busca a su familia en una selva tropical arrasada por un ciclón. La escala es la mecánica central: todo es enorme y casi todo te puede comer.</p>
+        <span class="status" data-i18n="p4.status">En desarrollo · preparando una demo</span>
         <div class="mission">
           <h4 data-i18n="p4.h">Lo que estoy explorando</h4>
           <ul>
-            <li data-i18n="p4.l1">Lógica de juego con Blueprints: ciclo de día y noche, hambre, sed y depredadores que patrullan.</li>
-            <li data-i18n="p4.l2">Modelado y animación del anolis en Blender, con versión macho y hembra.</li>
-            <li data-i18n="p4.l3">Diseño de sonido propio, generado de forma sintética.</li>
-            <li data-i18n="p4.l4">Un flujo de trabajo con IA: Claude Code conectado a Unreal y a Blender mediante MCP.</li>
+            <li data-i18n="p4.l1">Lógica de juego con Blueprints: hambre y sed que se notan en el cuerpo del anolis, depredadores que patrullan y acechan, y una cola que puedes soltar para escapar.</li>
+            <li data-i18n="p4.l2">Exploración con pistas y un cuaderno de campo: la tormenta amaina con cada pista que encuentras.</li>
+            <li data-i18n="p4.l3">Una selva construida con scripts de Python y PCG: el terreno y miles de plantas repartidas según el hábitat.</li>
+            <li data-i18n="p4.l4">Modelado en Blender de la serpiente, la araña y los insectos, y adaptación de un modelo con licencia para el anolis, en versión macho y hembra.</li>
+            <li data-i18n="p4.l5">Sonidos propios sintetizados con scripts, combinados con audio de licencia libre.</li>
+            <li data-i18n="p4.l6">Un flujo de trabajo con IA: Claude Code conectado a Unreal y a Blender mediante MCP.</li>
           </ul>
         </div>
         <div class="atmo">
           <h4 data-i18n="p4.tools">Herramientas</h4>
-          <ul class="chips"><li>Unreal Engine 5</li><li>Blueprints</li><li>Blender</li><li>Claude Code + MCP</li><li>Git LFS</li></ul>
+          <ul class="chips"><li>Unreal Engine 5.8</li><li>Blueprints</li><li>PCG</li><li>Blender</li><li>Python</li><li>Claude Code + MCP</li><li>Git LFS</li></ul>
         </div>
       </div>
     </article>
@@ -504,7 +507,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       </div>
       <div class="stars-grid">
         <div class="const"><h3>Frontend</h3><ul><li style="--i:0">Angular</li><li style="--i:1">TypeScript</li><li style="--i:2">HTML y CSS</li><li style="--i:3">Chart.js</li></ul></div>
-        <div class="const"><h3>Backend</h3><ul><li style="--i:1">NestJS</li><li style="--i:2">Node.js</li><li style="--i:3">Prisma · TypeORM · Sequelize</li><li style="--i:4">JWT</li></ul></div>
+        <div class="const"><h3>Backend</h3><ul><li style="--i:1">NestJS</li><li style="--i:2">Node.js</li><li style="--i:3">Prisma · TypeORM · Sequelize</li><li style="--i:4">JWT</li><li style="--i:5">Stripe · Socket.IO</li></ul></div>
         <div class="const"><h3 data-i18n="map.data">Datos</h3><ul><li style="--i:2">PostgreSQL</li><li style="--i:3">MySQL</li><li style="--i:4">Supabase</li></ul></div>
         <div class="const"><h3 data-i18n="map.ops">Calidad y despliegue</h3><ul><li style="--i:0">Playwright</li><li style="--i:1">Docker</li><li style="--i:2">nginx</li></ul></div>
         <div class="const"><h3 data-i18n="map.team">Equipo y diseño</h3><ul><li style="--i:0" data-i18n="map.git">Git y GitHub</li><li style="--i:1">Trello</li><li style="--i:2">Figma</li></ul></div>
@@ -554,7 +557,7 @@ const CONTACT = {
   linkedin: "https://www.linkedin.com/in/wenceslao-maldonado",
   cv: "CV_Wenceslao_Maldonado.pdf", // PDF publicado junto a la página
   cvPreview: "cv-preview.png",       // imagen del CV para verlo sin salir de la página
-  repos: { puente: "https://github.com/wenmaldo7-design/puente-laboral", fifa: "https://github.com/wenmaldo7-design/Fifa-app", tijera: "https://github.com/wenmaldo7-design/Tijerapp" } // vacío = enlaza a tu perfil de GitHub
+  repos: { puente: "https://github.com/wenmaldo7-design/puente-laboral", fifa: "https://github.com/wenmaldo7-design/Fifa-app" } // vacío = enlaza a tu perfil de GitHub
 };
 
 const EN = {
@@ -579,18 +582,23 @@ const EN = {
   "p2.desc":"An app to explore and manage FIFA men's and women's players. Technical challenge for the XAcademy bootcamp.",
   "p2.l1":"JWT authentication with rate limiting.","p2.l2":"CSV import and export with duplicate detection.","p2.l3":"Statistics with radar and progression charts.",
   "p2.l4":"AI-generated narrative analysis for each player.","p2.l5":"The whole environment running in Docker containers.",
-  "p3.num":"Planet 03","p3.class":"Class: booking system",
-  "p3.desc":"A booking system for hair salons and barbershops, with three roles: clients, staff and admins.",
+  "p3.num":"Planet 03","p3.class":"Class: SaaS booking platform","p3.status":"In development · private code",
+  "p3.desc":"A booking platform for hair salons, barbershops and other appointment-based businesses. Each business gets its own subdomain, its own branding and three roles: clients, staff and admins.",
   "p3.l1":"Prevented double bookings with pessimistic locking in the database (SELECT … FOR UPDATE).",
-  "p3.l2":"Instant session revocation: the user's status is checked on every request instead of waiting for the JWT to expire.",
-  "p3.l3":"Versioned database migrations.","p3.l4":"End-to-end tests with Playwright.","p3.l5":"Deployment with Docker and nginx.",
+  "p3.l2":"Multi-tenant: a single installation serves many businesses, each with isolated data and its own time zone.",
+  "p3.l3":"Stripe subscriptions: free trial, monthly payments and a read-only mode if a business stops paying.",
+  "p3.l4":"Real-time chat, appointment emails with each business's branding and WhatsApp API integration.",
+  "p3.l5":"Instant session revocation: the user's status is checked on every request instead of waiting for the JWT to expire.",
+  "p3.l6":"Versioned migrations, end-to-end tests with Playwright and deployment with Docker and nginx.",
   "p4.num":"Signal detected","p4.class":"Class: video game · uncharted",
-  "p4.desc":"My personal game project: a third-person survival game where you play a tiny anole lizard in a jungle inspired by Madagascar. Scale is the core mechanic: everything is huge and almost everything can eat you.",
-  "p4.status":"In development","p4.h":"What I'm exploring",
-  "p4.l1":"Gameplay logic with Blueprints: day and night cycle, hunger, thirst and patrolling predators.",
-  "p4.l2":"Modelling and animating the anole in Blender, with male and female versions.",
-  "p4.l3":"Original sound design, generated synthetically.",
-  "p4.l4":"An AI-assisted workflow: Claude Code connected to Unreal and Blender through MCP.",
+  "p4.desc":"My personal game project: a third-person survival game where you play a tiny anole lizard searching for its family in a tropical jungle ravaged by a cyclone. Scale is the core mechanic: everything is huge and almost everything can eat you.",
+  "p4.status":"In development · demo in progress","p4.h":"What I'm exploring",
+  "p4.l1":"Gameplay logic with Blueprints: hunger and thirst that show on the anole's body, predators that patrol and ambush, and a tail you can drop to escape.",
+  "p4.l2":"Exploration with clues and a field notebook: the storm eases with every clue you find.",
+  "p4.l3":"A jungle built with Python scripts and PCG: the terrain and thousands of plants distributed by habitat.",
+  "p4.l4":"Blender modelling of the snake, the spider and the insects, plus a licensed model adapted for the anole, with male and female versions.",
+  "p4.l5":"Original sounds synthesised with scripts, combined with freely licensed audio.",
+  "p4.l6":"An AI-assisted workflow: Claude Code connected to Unreal and Blender through MCP.",
   "p4.tools":"Tools",
   "map.eyebrow":"Entry 003 · Technologies","map.title":"Star map","map.lede":"The constellations I navigate by.",
   "map.data":"Data","map.ops":"Quality and deployment","map.ai":"Applied AI","map.team":"Team and design","map.git":"Git and GitHub",
